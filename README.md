@@ -14,7 +14,7 @@ AI Debate Banter is a real-time, voice-interactive debate platform where you fac
 ## 🛠️ Setup Instructions
 
 ### 1. Prerequisites
-- Python 3.10+
+- Python 3.13+
 - A modern browser (Chrome or Edge recommended for Web Speech API support).
 
 ### 2. Install Dependencies
